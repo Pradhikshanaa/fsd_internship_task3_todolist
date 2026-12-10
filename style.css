@@ -1,0 +1,111 @@
+body {
+  font: 18px/1.6 system-ui, sans-serif;
+  margin: 0;
+  color: #17212b;
+}
+
+main, header, footer {
+  max-width: 56rem;
+  margin: auto;
+  padding: 1rem;
+}
+
+input, button {
+  font: inherit;
+  padding: .6rem;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  background: #f4f4f4;
+}
+
+:focus-visible {
+  outline: 3px solid #154c79;
+  outline-offset: 3px;
+}
+
+#form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+#form label {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  flex: 1 1 16rem;
+}
+
+#form input {
+  flex: 1 1 12rem;
+}
+
+#list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+#list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: #f4f4f4;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1;
+  cursor: pointer;
+}
+
+.task-item input[type="checkbox"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  padding: 0;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.task-text {
+  overflow-wrap: anywhere;
+}
+
+#list li.done .task-text {
+  text-decoration: line-through;
+  color: #5c6b7a;
+}
+
+#message {
+  color: #4a5568;
+  min-height: 1.6em;
+}
